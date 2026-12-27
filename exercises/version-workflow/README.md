@@ -122,7 +122,7 @@ Just above the loop, where the Activity call was prior to
 the change, add the following line:
 
 ```python
-is_patched = workflow.patched("moved-thank-you-after-loop:")
+is_patched = workflow.patched("moved-thank-you-after-loop")
 ```
 
 This establishes a logical branch for code execution, identified 
